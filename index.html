@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Просрочка: с кем связаться и когда нельзя. Демо</title>
+<meta name="description" content="Рабочее демо: очередь просроченных договоров, прогноз с объяснением, проверка перед каждым контактом и журнал. Все данные выдуманы.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e5a6e'/%3E%3Cpath d='M8 17l5 5 11-12' fill='none' stroke='white' stroke-width='3.5'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./web/style.css">
+</head>
+<body>
+<a class="skip" href="#main">К очереди и карточке</a>
+<header class="top" id="top"></header>
+<section class="tour" id="tour" aria-label="Рассказ и трудные случаи"></section>
+<nav class="tabs" id="tabs" aria-label="Разделы"></nav>
+<main id="main" tabindex="-1">
+  <p class="boot" id="boot">Загружаем демо…</p>
+  <noscript><p class="boot">Демо работает прямо в браузере, поэтому нужен включённый JavaScript.</p></noscript>
+</main>
+<footer class="foot">Все люди, договоры, адреса и суммы выдуманы. Наружу ничего не отправляется. Цифры на выдуманных данных показывают только то, что цепочка работает.</footer>
+<script>
+if (location.protocol === 'file:') document.getElementById('boot').textContent = 'Файл открыт с диска, а браузер так модули не загружает. Запустите в папке проекта: npm start, и откройте http://127.0.0.1:8080';
+</script>
+<script type="module" src="./web/app.js"></script>
+</body>
+</html>

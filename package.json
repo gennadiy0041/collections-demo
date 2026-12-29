@@ -1,0 +1,13 @@
+{
+  "name": "collections-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Демо модуля работы с просрочкой: сегмент, прогноз, рекомендация, проверка перед контактом, журнал. Все данные выдуманы.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node --test --test-concurrency=1 tests/*.test.js",
+    "train": "node model/train.js"
+  }
+}
